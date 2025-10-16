@@ -1,11 +1,25 @@
-<div align="center">
+# 재정 기록 일지 (Financial Journal)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+개인의 재정 활동(수입, 지출, 포인트 등)을 기록하고 월별/연도별로 요약하여 볼 수 있는 간단한 웹 애플리케이션입니다.
 
-  <h1>Built with AI Studio</h2>
+## 주요 기능
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **재정 기록 CRUD**: 일일 재정 기록을 추가, 수정, 삭제할 수 있습니다.
+- **다양한 항목 기록**: 날짜, 참여 프로젝트 수, 수입(USD), 지출(USD), 예치포인트, 거래포인트를 기록합니다.
+- **데이터 요약 및 필터링**: 연도별, 월별로 데이터를 필터링하고 요약된 정보를 확인할 수 있습니다.
+- **자동 계산**: 총 수입, 총 지출, 순이익, 총 포인트를 자동으로 계산하여 보여줍니다.
+- **자동 환율 적용**: USD로 입력된 금액을 원화(KRW)로 자동 환산하여 표시합니다.
+- **데이터 영속성**: 모든 데이터는 브라우저의 로컬 스토리지(Local Storage)에 안전하게 저장되어, 창을 닫았다가 다시 열어도 데이터가 유지됩니다.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 기술 스택
 
-</div>
+- **React**: 사용자 인터페이스를 구축하기 위한 JavaScript 라이브러리
+- **TypeScript**: 정적 타입을 지원하여 코드의 안정성을 높임
+- **Tailwind CSS**: 빠른 UI 개발을 위한 유틸리티 우선 CSS 프레임워크
+
+## 실행 방법
+
+이 프로젝트는 별도의 빌드(build) 과정이나 서버 설정이 필요하지 않습니다.
+
+1. 이 GitHub 리포지토리를 컴퓨터에 클론하거나 다운로드합니다.
+2. `index.html` 파일을 웹 브라우저에서 열면 애플리케이션이 바로 실행됩니다.

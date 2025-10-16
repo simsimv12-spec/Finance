@@ -1,0 +1,5 @@
+{
+  "name": "Financial Journal",
+  "description": "An application to log and track financial records including points, projects, income, and expenses. It allows users to add, edit, delete, and view aggregated summaries by year and month.",
+  "requestFramePermissions": []
+}
